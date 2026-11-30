@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>Curriculum Vitae | Dr. Abdulhafed Triesh</title>
+</head>
+<body data-page="cv">
+<header class="nav">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span id="brand-name"></span></a>
+  <nav>
+    <a href="index.html" data-i18n="home"></a>
+    <button class="lang-btn" id="lang-btn" type="button"></button>
+    <a class="btn small" href="index.html#book" data-i18n="book"></a>
+  </nav>
+</header>
+<main id="top" class="wrap cv-page">
+  <div class="cv-top">
+    <div><h1 data-i18n="cvTitle"></h1><p class="sub" id="cv-sub"></p></div>
+    <div class="cv-actions"><a class="btn ghost" href="index.html" data-i18n="back"></a><button class="btn" type="button" id="print-btn" data-i18n="print"></button></div>
+  </div>
+  <div id="cv-list"></div>
+  <h3 class="mt" data-i18n="certsTitle"></h3><ul id="certs" class="certs"></ul>
+  <h3 class="mt" data-i18n="keysTitle"></h3><div id="keys" class="chips"></div>
+  <div class="cta-band"><h2 data-i18n="cvCtaTitle"></h2><p data-i18n="cvCtaText"></p>
+    <a class="btn big" href="index.html#book"><span data-i18n="ctaMain"></span><small data-i18n="ctaSub"></small></a></div>
+</main>
+<footer>
+  <img src="assets/logo-white.png" alt="">
+  <p><strong id="f-name"></strong><br><span id="f-role"></span></p>
+  <p><span id="f-walabel"></span><a id="f-phone" href="#" target="_blank" rel="noopener" dir="ltr"></a><br><a id="f-mail" href="#"></a><br><span id="f-loc"></span></p>
+  <div class="socials" id="socials" aria-label="Social media"></div>
+</footer>
+<a id="wa-float" class="wa-float" href="#" target="_blank" rel="noopener"></a>
+<script src="js/config.js"></script>
+<script src="js/lang-en.js"></script>
+<script src="js/lang-ar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

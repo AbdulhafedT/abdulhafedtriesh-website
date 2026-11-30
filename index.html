@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>Dr. Abdulhafed Triesh | Psychiatrist in Tripoli, Libya</title>
+<meta name="description" content="Dr. Abdulhafed Triesh, psychiatrist in Tripoli, Libya. Request an online psychiatric consultation.">
+</head>
+<body data-page="home">
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span id="brand-name"></span></a>
+  <nav>
+    <a href="#about" data-i18n="about"></a><a href="#services" data-i18n="care"></a><a href="#in-person" data-i18n="inPerson"></a><a href="cv.html" data-i18n="cv"></a>
+    <button class="lang-btn" id="lang-btn" type="button"></button>
+    <a class="btn small" href="#book" data-i18n="book"></a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow" data-i18n="heroEyebrow"></p>
+      <h1 data-i18n="heroTitle"></h1>
+      <p class="lead" data-i18n="heroLead"></p>
+      <div class="cta-row">
+        <a class="btn big" href="#book"><span data-i18n="ctaMain"></span><small data-i18n="ctaSub"></small></a>
+        <a class="btn ghost" id="wa-hero" href="#" target="_blank" rel="noopener" data-i18n="wa"></a>
+      </div>
+      <ul class="trust" id="trust"></ul>
+    </div>
+    <div class="hero-img"><div class="arch"></div><img id="portrait" src="assets/portrait.webp" alt=""></div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <div>
+      <h2 data-i18n="aboutTitle"></h2>
+      <div id="summary"></div>
+      <div id="stats" class="stats"></div>
+    </div>
+    <figure class="video">
+      <video controls playsinline preload="metadata" poster="assets/video-poster.jpg"><source src="assets/intro.mp4" type="video/mp4"></video>
+      <figcaption data-i18n="videoCap"></figcaption>
+    </figure>
+  </section>
+
+  <section id="services" class="band"><div class="wrap">
+    <h2 data-i18n="careTitle"></h2><p class="sub" data-i18n="careSub"></p>
+    <div id="service-cards" class="cards"></div>
+    <h3 class="mt" data-i18n="areasTitle"></h3><div id="focus" class="chips"></div>
+  </div></section>
+
+  <section id="in-person" class="wrap">
+    <h2 data-i18n="ipTitle"></h2><p class="sub" data-i18n="ipSub"></p>
+    <div id="places" class="cards"></div><p class="note" id="online-note"></p>
+  </section>
+
+  <section id="book" class="band booking"><div class="wrap">
+    <div class="book-head">
+      <h2 data-i18n="bookTitle"></h2><p class="sub" data-i18n="bookSub"></p>
+      <ol class="steps" id="steps"></ol>
+      <p class="alert"><b data-i18n="emergencyLabel"></b> <span data-i18n="emergencyText"></span></p>
+      <a class="btn ghost" id="open-form" href="#" target="_blank" rel="noopener" data-i18n="openForm"></a>
+    </div>
+    <div class="frame" id="frame"></div>
+  </div></section>
+
+  <section id="cv" class="wrap cv-teaser">
+    <h2 data-i18n="cvTeaserTitle"></h2><p class="sub" data-i18n="cvTeaserText"></p>
+    <div id="highlights" class="chips"></div>
+    <p class="mt"><a class="btn" href="cv.html" data-i18n="viewCv"></a></p>
+  </section>
+
+  <section class="band"><div class="wrap faq"><h2 data-i18n="faqTitle"></h2><div id="faq"></div></div></section>
+</main>
+<footer>
+  <img src="assets/logo-white.png" alt="">
+  <p><strong id="f-name"></strong><br><span id="f-role"></span></p>
+  <p><span id="f-walabel"></span><a id="f-phone" href="#" target="_blank" rel="noopener" dir="ltr"></a><br><a id="f-mail" href="#"></a><br><span id="f-loc"></span></p>
+  <div class="socials" id="socials" aria-label="Social media"></div>
+</footer>
+<a id="wa-float" class="wa-float" href="#" target="_blank" rel="noopener"></a>
+<script src="js/config.js"></script>
+<script src="js/lang-en.js"></script>
+<script src="js/lang-ar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

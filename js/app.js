@@ -1,0 +1,63 @@
+(function () {
+  const C = window.CFG, LANGS = window.L, $ = (id) => document.getElementById(id);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const store = { get() { try { return localStorage.getItem("lang"); } catch (e) { return null; } }, set(v) { try { localStorage.setItem("lang", v); } catch (e) {} } };
+  const ok = (v) => v === "ar" || v === "en";
+  let lang = [new URLSearchParams(location.search).get("lang"), store.get()].find(ok) || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+  const WA_MSG = { en: "Hello Dr. Triesh, I would like to ask about an online consultation.", ar: "مرحبًا د. طريش، أود الاستفسار عن استشارة عبر الإنترنت." };
+  const page = document.body.dataset.page;
+
+  function render() {
+    const T = LANGS[lang], U = T.ui, h = document.documentElement;
+    h.lang = lang; h.dir = T.dir; document.title = page === "cv" ? U.cvHtmlTitle : U.htmlTitle;
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = U[el.dataset.i18n]; });
+    $("lang-btn").textContent = U.langBtn; $("lang-btn").lang = lang === "ar" ? "en" : "ar";
+    $("brand-name").textContent = T.name;
+
+    const wa = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(WA_MSG[lang])}`;
+    $("wa-float").href = wa; $("wa-float").textContent = U.wa;
+    if ($("wa-hero")) $("wa-hero").href = wa;
+    $("f-name").textContent = T.name; $("f-role").textContent = T.role; $("f-loc").textContent = T.location; $("f-walabel").textContent = U.footerWa;
+    $("f-phone").textContent = C.phoneShow; $("f-phone").href = wa;
+    $("f-mail").textContent = C.email; $("f-mail").href = "mailto:" + C.email;
+    $("socials").innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("");
+
+    const acc = (g) => `<details class="acc"${g.open ? " open" : ""}><summary>${esc(g.id)}</summary>` + g.items.map((i) => `<div class="item">${i.w ? `<small>${esc(i.w)}</small>` : ""}<b>${esc(i.t)}</b>${i.s ? `<em>${esc(i.s)}</em>` : ""}` + (i.p.length ? `<ul>${i.p.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + `</div>`).join("") + `</details>`;
+
+    if (page === "cv") {
+      $("cv-sub").textContent = T.cvName + " · " + T.location;
+      $("cv-list").innerHTML = T.cv.map(acc).join("");
+      $("certs").innerHTML = T.certificates.map((c) => `<li>${esc(c)}</li>`).join("");
+      $("keys").innerHTML = T.keys.map((k) => `<span>${esc(k)}</span>`).join("");
+      return;
+    }
+
+    $("portrait").alt = T.name + ", " + T.role;
+    $("trust").innerHTML = U.trust.map((t) => `<li>${esc(t)}</li>`).join("");
+    $("summary").innerHTML = T.summary.map((p) => `<p>${esc(p)}</p>`).join("");
+    $("stats").innerHTML = T.stats.map((s) => `<div class="stat"><b><bdi dir="ltr">${esc(s.value)}</bdi></b><span>${esc(s.label)}</span></div>`).join("");
+    $("service-cards").innerHTML = T.services.map((s) => `<div class="card"><span class="tag">${esc(U.tagOnline)}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p><a href="#book">${esc(U.bookLink)}</a></div>`).join("");
+    $("focus").innerHTML = T.focus.map((s) => `<span>${esc(s)}</span>`).join("");
+    $("places").innerHTML = T.inPerson.map((p) => `<div class="card"><span class="tag">${esc(p.city)} &middot; ${esc(p.since)}</span><h3>${esc(p.place)}</h3><p>${esc(p.text)}</p></div>`).join("");
+    $("online-note").textContent = U.alsoOnline + T.online.join(U.and) + ".";
+    $("steps").innerHTML = U.steps.map((s) => `<li>${esc(s)}</li>`).join("");
+    $("highlights").innerHTML = T.highlights.map((s) => `<span>${esc(s)}</span>`).join("");
+    $("faq").innerHTML = T.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
+
+    // Google Form: embedded in the page (reloaded only if the form link changes, so typed answers are kept)
+    const url = (lang === "ar" && C.formUrlAr) ? C.formUrlAr : C.formUrl, fr = $("frame");
+    $("open-form").href = url;
+    if (fr.dataset.url !== url) {
+      fr.dataset.url = url;
+      fr.innerHTML = C.embedForm ? `<iframe src="${esc(url)}?embedded=true" title="Appointment request form" loading="lazy"></iframe>`
+        : `<div class="cta-card"><a class="btn big" href="${esc(url)}" target="_blank" rel="noopener"><span>${esc(U.ctaMain)}</span><small>${esc(U.ctaSub)}</small></a></div>`;
+    }
+  }
+
+  $("lang-btn").addEventListener("click", () => { lang = lang === "ar" ? "en" : "ar"; store.set(lang); render(); });
+  if ($("print-btn")) {
+    $("print-btn").addEventListener("click", () => window.print());
+    window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach((d) => { d.open = true; }));
+  }
+  render();
+})();
