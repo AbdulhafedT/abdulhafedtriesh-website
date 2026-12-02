@@ -20,6 +20,11 @@
     $("f-name").textContent = T.name; $("f-role").textContent = T.role; $("f-loc").textContent = T.location; $("f-walabel").textContent = U.footerWa;
     $("f-phone").textContent = C.phoneShow; $("f-phone").href = wa;
     $("f-mail").textContent = C.email; $("f-mail").href = "mailto:" + C.email;
+    const mail = "mailto:" + C.email + "?subject=" + encodeURIComponent(U.mailSubject);
+    document.querySelectorAll(".mail-link").forEach((el) => { el.href = mail; el.textContent = C.email; });
+    if ($("email-btn")) $("email-btn").href = mail;
+    if ($("c-wa-num")) { $("c-wa-num").textContent = C.phoneShow; $("c-wa-num").href = wa; $("c-wa-btn").href = wa; $("c-loc").textContent = T.location; }
+    if ($("cv-wa")) { $("cv-wa").textContent = C.phoneShow; $("cv-wa").href = wa; }
     $("socials").innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("");
 
     const acc = (g) => `<details class="acc"${g.open ? " open" : ""}><summary>${esc(g.id)}</summary>` + g.items.map((i) => `<div class="item">${i.w ? `<small>${esc(i.w)}</small>` : ""}<b>${esc(i.t)}</b>${i.s ? `<em>${esc(i.s)}</em>` : ""}` + (i.p.length ? `<ul>${i.p.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + `</div>`).join("") + `</details>`;

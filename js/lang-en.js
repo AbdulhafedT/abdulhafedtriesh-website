@@ -8,6 +8,13 @@ window.L.en = {
  "cvName": "Abdulhafed Muhammed Triesh",
  "ui": {
   "and": " and ",
+  "contact": "Contact",
+  "contactTitle": "Contact Dr. Abdulhafed",
+  "contactSub": "Write to me by email or WhatsApp. To request an appointment, please use the request form above.",
+  "emailLabel": "Professional email", "emailBtn": "✉️ Send an Email", "waLabel": "WhatsApp", "waBtn": "Chat on WhatsApp",
+  "locLabel": "Location", "locNote": "In-person visits are not booked through this website.",
+  "preferEmail": "Prefer to write? Email:", "mailSubject": "Inquiry from the website",
+  
   "htmlTitle": "Dr. Abdulhafed Triesh | Psychiatrist in Tripoli, Libya | Online Consultations",
   "cvHtmlTitle": "Curriculum Vitae | Dr. Abdulhafed Triesh, Psychiatrist",
   "about": "About",

@@ -20,9 +20,11 @@ Static site (HTML/CSS/JS) for free hosting on GitHub Pages.
 - English text: `js/lang-en.js`. Arabic text: `js/lang-ar.js`. Keep both files in step when you change something.
 - Shared settings (WhatsApp number, email, social links, Google Form link): `js/config.js`.
 
-## Google Form
-- The form link is `formUrl` in `js/config.js`; it appears inside the page (set `embedForm` to `false` to show a button instead).
-- The form itself is in English. To show an Arabic form to Arabic visitors, create a second Google Form in Arabic and add
-  `formUrlAr: "https://docs.google.com/forms/d/e/.../viewform",` to `js/config.js`.
-- If the embedded form does not appear, check that the form does not require sign-in (Settings > Responses).
+## Contact details
+Email, WhatsApp number, social links and the two Google Form links are in `js/config.js`.
+The professional email appears in the contact section, the footer, next to the booking form, and on the CV page.
+
+## Google Forms
+- English visitors see the English form (`formUrl`); Arabic visitors see the Arabic form (`formUrlAr`).
+- If an embedded form does not appear, check that it does not require sign-in (Settings > Responses).
 - To get an email for each request: in the linked Google Sheet choose **Tools > Notification rules**.
