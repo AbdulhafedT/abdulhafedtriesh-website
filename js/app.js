@@ -43,8 +43,8 @@
     $("stats").innerHTML = T.stats.map((s) => `<div class="stat"><b><bdi dir="ltr">${esc(s.value)}</bdi></b><span>${esc(s.label)}</span></div>`).join("");
     $("service-cards").innerHTML = T.services.map((s) => `<div class="card"><span class="tag">${esc(U.tagOnline)}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p><a href="#book">${esc(U.bookLink)}</a></div>`).join("");
     $("focus").innerHTML = T.focus.map((s) => `<span>${esc(s)}</span>`).join("");
-    $("places").innerHTML = T.inPerson.map((p) => `<div class="card"><span class="tag">${esc(p.city)} &middot; ${esc(p.since)}</span><h3>${esc(p.place)}</h3><p>${esc(p.text)}</p></div>`).join("");
-    $("online-note").textContent = U.alsoOnline + T.online.join(U.and) + ".";
+    $("places").innerHTML = T.inPerson.map((p) => `<div class="card"><span class="tag">${esc(p.city)}</span><h3>${esc(p.place)}</h3><p>${esc(p.text)}</p><ul class="hours">${p.hours.map((h) => `<li><span>${esc(h.day)}</span><b>${esc(h.time)}</b></li>`).join("")}</ul></div>`).join("");
+    $("online-note").textContent = U.alsoOnline + T.online.join(U.sep) + ".";
     $("steps").innerHTML = U.steps.map((s) => `<li>${esc(s)}</li>`).join("");
     $("highlights").innerHTML = T.highlights.map((s) => `<span>${esc(s)}</span>`).join("");
     $("faq").innerHTML = T.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");

@@ -11,15 +11,19 @@ window.L.en = {
   "contact": "Contact",
   "contactTitle": "Contact Dr. Abdulhafed",
   "contactSub": "Write to me by email or WhatsApp. To request an appointment, please use the request form above.",
-  "emailLabel": "Professional email", "emailBtn": "✉️ Send an Email", "waLabel": "WhatsApp", "waBtn": "Chat on WhatsApp",
-  "locLabel": "Location", "locNote": "In-person visits are not booked through this website.",
-  "preferEmail": "Prefer to write? Email:", "mailSubject": "Inquiry from the website",
-  
+  "emailLabel": "Professional email",
+  "emailBtn": "✉️ Send an Email",
+  "waLabel": "WhatsApp",
+  "waBtn": "Chat on WhatsApp",
+  "locLabel": "Location",
+  "locNote": "In-person visits are not booked through this website.",
+  "preferEmail": "Prefer to write? Email:",
+  "mailSubject": "Inquiry from the website",
   "htmlTitle": "Dr. Abdulhafed Triesh | Psychiatrist in Tripoli, Libya | Online Consultations",
   "cvHtmlTitle": "Curriculum Vitae | Dr. Abdulhafed Triesh, Psychiatrist",
   "about": "About",
   "care": "Online care",
-  "inPerson": "In person",
+  "inPerson": "Schedule",
   "cv": "CV",
   "book": "Request an Appointment",
   "home": "Home",
@@ -39,13 +43,13 @@ window.L.en = {
   "videoTitle": "Watch",
   "videoCap": "Dr. Triesh in an interview at the “Youth Mental Health Challenges and Pathways to Recovery” dialogue.",
   "careTitle": "Online care",
-  "careSub": "Appointments through this website are online only.",
+  "careSub": "Too far from the clinic, or can't make it in person? Have your session online, with full privacy and confidentiality. Appointments through this website are online only.",
   "tagOnline": "Online",
   "bookLink": "📅 Request an Appointment →",
   "areasTitle": "Areas of practice",
-  "ipTitle": "Where I work in person",
-  "ipSub": "For your information. In-person visits are not booked through this website; please contact these facilities directly.",
-  "alsoOnline": "Also seeing patients online through: ",
+  "ipTitle": "My in-person schedule 🌿",
+  "ipSub": "Where and when you can see me in person. In-person visits are not booked through this website; please contact the clinic directly.",
+  "alsoOnline": "Online consultations are also available through: ",
   "bookTitle": "📅 Request an Appointment",
   "bookSub": "Submit your appointment request online. Submitting the form does not confirm an appointment: you will be contacted to arrange a suitable time.",
   "steps": [
@@ -67,15 +71,18 @@ window.L.en = {
   "back": "← Back to home",
   "print": "Print / save as PDF",
   "cvCtaTitle": "Ready for an online consultation?",
-  "cvCtaText": "Submit your appointment request online."
+  "cvCtaText": "Submit your appointment request online.",
+  "sep": ", "
  },
  "highlights": [
   "MBBS, University of Tripoli (2023)",
   "Libyan Board of Psychiatry: ranked first (2025)",
   "MRCPsych Papers A & B passed",
+  "Libyan Fellowship in Psychiatry, Part I: passed (2026)",
   "TEDx speaker (2025)",
   "Co-founder, Libyan Psychiatrists Union",
-  "Psychiatrist at Psy Care Clinic and Al-Razi Hospital"
+  "Psychiatrist at Psy Care Clinic and Al-Razi Hospital",
+  "Board member, Libyan Union Against Cancer"
  ],
  "summary": [
   "Dedicated mental health professional passionate about empowering communities through psychosocial support and education. Skilled in trauma counseling, psychotherapy, and managing complex crises.",
@@ -114,35 +121,55 @@ window.L.en = {
   }
  ],
  "focus": [
-  "Mood disorders",
-  "Psychotic disorders",
+  "Anxiety & panic attacks",
+  "Depression",
+  "Bipolar disorder",
+  "Personality disorders",
   "Substance use & addiction",
-  "Geriatric psychiatry",
+  "Psychological assessment & crisis management",
   "Trauma & PTSD",
-  "Crisis & disaster mental health",
+  "Psychotic disorders",
+  "Geriatric psychiatry",
   "Child behavior (Montessori-informed)"
  ],
  "inPerson": [
   {
+   "place": "Al-Erada Resort for Psychiatric Care",
+   "city": "Janzour, Tripoli",
+   "text": "Psychiatric assessment and treatment, with a focus on addiction recovery, rehabilitation and relapse prevention.",
+   "hours": [
+    {
+     "day": "Saturday",
+     "time": "3 PM to 7 PM"
+    }
+   ]
+  },
+  {
    "place": "Psy Care Clinic",
-   "city": "Tripoli",
-   "text": "Outpatient, inpatient and community psychiatric care within a multidisciplinary team.",
-   "since": "Since April 2025"
-  },
-  {
-   "place": "Al-Razi Hospital for Psychiatric and Neurological Diseases",
-   "city": "Tripoli",
-   "text": "Psychiatric care in Unit A, plus teaching and supervision of medical interns from the University of Tripoli.",
-   "since": "Since November 2023"
-  },
-  {
-   "place": "Al-Erada Resort",
-   "city": "Tripoli",
-   "text": "Assessment and treatment of mental health and substance use disorders; addiction recovery, rehabilitation and relapse prevention.",
-   "since": "Since October 2026"
+   "city": "Souq Al-Jumaa, Tripoli",
+   "text": "Outpatient and inpatient psychiatric care within a multidisciplinary team.",
+   "hours": [
+    {
+     "day": "Sunday",
+     "time": "2 PM to 7 PM"
+    },
+    {
+     "day": "Monday",
+     "time": "9 AM to 8 PM"
+    },
+    {
+     "day": "Tuesday",
+     "time": "9 AM to 2 PM"
+    },
+    {
+     "day": "Thursday",
+     "time": "Night on-call shift"
+    }
+   ]
   }
  ],
  "online": [
+  "Rouh Psychiatric Clinic (private sessions via WhatsApp)",
   "Dr. Blue App (tele-mental health)",
   "Speetar Telehealth Platform"
  ],
@@ -153,7 +180,7 @@ window.L.en = {
   },
   {
    "q": "Can I book an in-person visit here?",
-   "a": "No. Appointments through this website are online only. The hospitals and clinics where Dr. Triesh works are listed above for your information."
+   "a": "No. Appointments through this website are online only. My in-person clinics, days and hours are listed in the schedule section for your information."
   },
   {
    "q": "Is my information private?",
@@ -172,17 +199,18 @@ window.L.en = {
     {
      "w": "October 2026 - Present",
      "t": "Psychiatrist",
-     "s": "Al-Erada Resort, Tripoli, Libya",
+     "s": "Al-Erada Resort, Janzour, Tripoli, Libya",
      "p": [
       "Psychiatric assessment, diagnosis, and individualized treatment for mental health and substance use disorders.",
       "Outpatient consultations and treatment plans, collaborating with multidisciplinary teams in addiction recovery, psychological rehabilitation, relapse prevention, and continuity of care."
      ]
     },
     {
-     "w": "December 2025 - September 2026",
+     "w": "December 2025 - Present",
      "t": "Psychiatrist",
      "s": "Rouh Psychiatric Clinic, Tripoli, Libya",
      "p": [
+      "Provided in-person psychiatric care until September 2026; now provides online consultations only.",
       "Comprehensive psychiatric assessment and treatment for mental health and substance use disorders in an evidence-based clinical setting.",
       "Patient-centered care emphasizing accurate diagnosis, active listening, confidentiality, and individualized treatment planning.",
       "Contributed to a multidisciplinary team committed to ethical practice, privacy, and long-term improvement in patients' quality of life."
@@ -313,6 +341,14 @@ window.L.en = {
    "open": true,
    "items": [
     {
+     "w": "2026",
+     "t": "Libyan Fellowship in Psychiatry, Part I Examination",
+     "s": "",
+     "p": [
+      "Passed."
+     ]
+    },
+    {
      "w": "2025",
      "t": "Libyan Board of Psychiatry, Selection Examination",
      "s": "",
@@ -358,6 +394,33 @@ window.L.en = {
      "s": "",
      "p": [
       "Life Science major."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Psycho-Oncology & Cancer Care",
+   "open": true,
+   "items": [
+    {
+     "w": "4-6 December 2026",
+     "t": "Participant: High-Level Meeting on the Sultanate of Oman Resolution on Comprehensive Cancer Prevention and Control",
+     "s": "Oman Cancer Association, Muscat, Oman",
+     "p": [
+      "Contributed perspectives on psychosocial support and psycho-oncology."
+     ]
+    },
+    {
+     "w": "2021 - Present",
+     "t": "Board Member",
+     "s": "Libyan Union Against Cancer",
+     "p": [
+      "Helps direct organizational strategy.",
+      "Led the \"Early Detection Saves Lives\" campaign, educating 5,000+ people on screening.",
+      "Organized an annual cancer conference with 500+ clinicians, patients, and caregivers.",
+      "Represented the Union at the Arab Meeting for the Alliance of Breast Cancer Associations in Algeria (March 4-5, 2023), contributing to the formation of the Arab Union for Breast Cancer Prevention.",
+      "Guest speaker at the Ethar Association's Mauritania Cancer Awareness Conference (January 2024), Nouakchott, lecturing on “The Power of Psychological Support in Caring for Cancer Patients”.",
+      "Attended the Jordan Breast Cancer Program 2nd Regional Conference (June 2023)."
      ]
     }
    ]
@@ -603,19 +666,6 @@ window.L.en = {
   {
    "id": "Community & humanitarian work",
    "items": [
-    {
-     "w": "2021 - Present",
-     "t": "Board Member",
-     "s": "Libyan Union Against Cancer",
-     "p": [
-      "Helps direct organizational strategy.",
-      "Led the \"Early Detection Saves Lives\" campaign, educating 5,000+ people on screening.",
-      "Organized an annual cancer conference with 500+ clinicians, patients, and caregivers.",
-      "Represented the Union at the Arab Meeting for the Alliance of Breast Cancer Associations in Algeria (March 4-5, 2023), contributing to the formation of the Arab Union for Breast Cancer Prevention.",
-      "Guest speaker at the Mauritania Cancer Awareness Conference (January 2024), Nouakchott.",
-      "Attended the Jordan Breast Cancer Program 2nd Regional Conference (June 2023)."
-     ]
-    },
     {
      "w": "September - October 2023",
      "t": "Flood response and crisis mental health, Derna",

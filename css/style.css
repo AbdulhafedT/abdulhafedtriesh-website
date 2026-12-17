@@ -100,3 +100,8 @@ footer img{height:56px}footer p{margin:0}footer a{text-decoration:none}
 .contact .card{gap:12px}.contact .btn{align-self:flex-start;margin-top:auto}
 .big-link{font:600 1.05rem var(--sans);word-break:break-all}.big-text{font:700 1.15rem var(--serif);color:var(--green)!important;margin:0}
 [lang=ar] .big-text{font-family:Cairo,var(--serif)}
+
+/* ---- v9: schedule ---- */
+.hours{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+.hours li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.hours span{color:var(--muted);font-weight:600}.hours b{color:var(--green)}
