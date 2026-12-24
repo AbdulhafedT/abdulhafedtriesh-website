@@ -27,7 +27,7 @@
     if ($("cv-wa")) { $("cv-wa").textContent = C.phoneShow; $("cv-wa").href = wa; }
     $("socials").innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("");
 
-    const acc = (g) => `<details class="acc"${g.open ? " open" : ""}><summary>${esc(g.id)}</summary>` + g.items.map((i) => `<div class="item">${i.w ? `<small>${esc(i.w)}</small>` : ""}<b>${esc(i.t)}</b>${i.s ? `<em>${esc(i.s)}</em>` : ""}` + (i.p.length ? `<ul>${i.p.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + `</div>`).join("") + `</details>`;
+    const acc = (g) => `<details class="acc"${g.open ? " open" : ""}><summary>${esc(g.id)}</summary>` + g.items.map((i) => `<div class="item">${i.w ? `<small>${esc(i.w)}</small>` : ""}<b>${esc(i.t)}</b>${i.s ? `<em>${esc(i.s)}</em>` : ""}` + (i.p.length ? `<ul>${i.p.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + (i.l ? `<p class="links">${i.l.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(" &middot; ")}</p>` : "") + `</div>`).join("") + `</details>`;
 
     if (page === "cv") {
       $("cv-sub").textContent = T.cvName + " · " + T.location;
@@ -46,6 +46,10 @@
     $("places").innerHTML = T.inPerson.map((p) => `<div class="card"><span class="tag">${esc(p.city)}</span><h3>${esc(p.place)}</h3><p>${esc(p.text)}</p><ul class="hours">${p.hours.map((h) => `<li><span>${esc(h.day)}</span><b>${esc(h.time)}</b></li>`).join("")}</ul></div>`).join("");
     $("online-note").textContent = U.alsoOnline + T.online.join(U.sep) + ".";
     $("steps").innerHTML = U.steps.map((s) => `<li>${esc(s)}</li>`).join("");
+    const R = T.research;
+    $("r-title").textContent = R.title; $("r-sub").textContent = R.sub;
+    $("paper").innerHTML = `<span class="badge">${esc(R.badge)}</span><h3 dir="ltr" lang="en">${esc(R.paperTitle)}</h3><div class="meta"><span>${esc(R.journal)}</span><span>${esc(R.date)}</span><span>${esc(R.role)}</span></div><p>${esc(R.text)}</p><div class="actions"><a class="btn" href="${esc(R.paperUrl)}" target="_blank" rel="noopener">${esc(R.btn)}</a><a class="btn ghost" href="${esc(R.doiUrl)}" target="_blank" rel="noopener" dir="ltr">DOI</a></div>`;
+    $("r-cards").innerHTML = R.cards.map((c) => `<div class="card"><h3>${esc(c.t)}</h3><p>${esc(c.x)}</p></div>`).join("");
     $("highlights").innerHTML = T.highlights.map((s) => `<span>${esc(s)}</span>`).join("");
     $("faq").innerHTML = T.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
 

@@ -72,13 +72,15 @@ window.L.en = {
   "print": "Print / save as PDF",
   "cvCtaTitle": "Ready for an online consultation?",
   "cvCtaText": "Submit your appointment request online.",
-  "sep": ", "
+  "sep": ", ",
+  "research": "Research"
  },
  "highlights": [
   "MBBS, University of Tripoli (2023)",
   "Libyan Board of Psychiatry: ranked first (2025)",
   "MRCPsych Papers A & B passed",
   "Libyan Fellowship in Psychiatry, Part I: passed (2026)",
+  "Co-author, published in Frontiers in Psychiatry (2026)",
   "TEDx speaker (2025)",
   "Co-founder, Libyan Psychiatrists Union",
   "Psychiatrist at Psy Care Clinic and Al-Razi Hospital",
@@ -170,6 +172,7 @@ window.L.en = {
  ],
  "online": [
   "Rouh Psychiatric Clinic (private sessions via WhatsApp)",
+  "Al-Tuma'nina Center for Mental Health Care and Addiction Treatment (online psychiatric consultations)",
   "Dr. Blue App (tele-mental health)",
   "Speetar Telehealth Platform"
  ],
@@ -197,6 +200,16 @@ window.L.en = {
    "open": true,
    "items": [
     {
+     "w": "December 2026 - Present",
+     "t": "Online Psychiatrist",
+     "s": "Al-Tuma'nina Center for Mental Health Care and Addiction Treatment, Tripoli, Libya",
+     "p": [
+      "Providing online psychiatric consultations and assessment for individuals experiencing mental health and substance use disorders.",
+      "Developing individualised treatment and follow-up plans through confidential telepsychiatry services.",
+      "Supporting access to specialised psychiatric care through remote consultations."
+     ]
+    },
+    {
      "w": "October 2026 - Present",
      "t": "Psychiatrist",
      "s": "Al-Erada Resort, Janzour, Tripoli, Libya",
@@ -210,10 +223,8 @@ window.L.en = {
      "t": "Psychiatrist",
      "s": "Rouh Psychiatric Clinic, Tripoli, Libya",
      "p": [
-      "Provided in-person psychiatric care until September 2026; now provides online consultations only.",
-      "Comprehensive psychiatric assessment and treatment for mental health and substance use disorders in an evidence-based clinical setting.",
-      "Patient-centered care emphasizing accurate diagnosis, active listening, confidentiality, and individualized treatment planning.",
-      "Contributed to a multidisciplinary team committed to ethical practice, privacy, and long-term improvement in patients' quality of life."
+      "December 2025 - September 2026: Provided psychiatric assessment and treatment for mental health and substance use disorders in a specialised clinical setting.",
+      "December 2026 - Present: Collaborating with the clinic to provide online psychiatric consultations, psychological assessment, and follow-up services."
      ]
     },
     {
@@ -337,6 +348,32 @@ window.L.en = {
    ]
   },
   {
+   "id": "Research & publications",
+   "open": true,
+   "items": [
+    {
+     "w": "23 December 2026",
+     "t": "Co-Author, Original Research Article: Prevalence of suicidal ideation and behavior and their association with family history of suicide among university students in post-conflict Libya: A cross-sectional C-SSRS screening study",
+     "s": "Frontiers in Psychiatry",
+     "p": [
+      "Research collaboration with the National Center for Disease Control (NCDC), Libya.",
+      "Contributed to a multicenter university-based study investigating the prevalence of suicidal ideation and behavior among university students in post-conflict Libya, using the Columbia-Suicide Severity Rating Scale (C-SSRS).",
+      "Examined associations between suicidal ideation, suicidal behavior, sex, age, and family history of suicide."
+     ],
+     "l": [
+      {
+       "label": "Read the paper",
+       "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2050531/full"
+      },
+      {
+       "label": "DOI: 10.3389/fpsyt.2026.2050531",
+       "url": "https://doi.org/10.3389/fpsyt.2026.2050531"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "Education & examinations",
    "open": true,
    "items": [
@@ -405,9 +442,12 @@ window.L.en = {
     {
      "w": "4-6 December 2026",
      "t": "Participant: High-Level Meeting on the Sultanate of Oman Resolution on Comprehensive Cancer Prevention and Control",
-     "s": "Oman Cancer Association, Muscat, Oman",
+     "s": "Oman Cancer Association, Grand Hyatt Muscat, Muscat, Sultanate of Oman",
      "p": [
-      "Contributed perspectives on psychosocial support and psycho-oncology."
+      "Participated in a high-level international meeting bringing together stakeholders and experts in cancer prevention and control.",
+      "Engaged in discussions on international cooperation, comprehensive cancer prevention, early detection, integrated cancer care, health-system strengthening, research, and capacity development.",
+      "Contributed perspectives on the role of psychosocial support and psycho-oncology in comprehensive cancer care.",
+      "Explored opportunities for regional collaboration, networking, and future partnerships in cancer prevention and control."
      ]
     },
     {
@@ -768,5 +808,44 @@ window.L.en = {
   "Motivated self-starter",
   "Skilled at building relationships and bringing people together",
   "Committed to positive impact through dedication and teamwork"
- ]
+ ],
+ "research": {
+  "title": "Research & scientific contributions",
+  "sub": "Published research, medical education and professional development.",
+  "badge": "Published research",
+  "paperTitle": "Prevalence of suicidal ideation and behavior and their association with family history of suicide among university students in post-conflict Libya: A cross-sectional C-SSRS screening study",
+  "journal": "Frontiers in Psychiatry",
+  "date": "23 December 2026",
+  "role": "Co-author",
+  "text": "A multicenter university-based study, in collaboration with Libya's National Center for Disease Control (NCDC), screening university students with the Columbia-Suicide Severity Rating Scale (C-SSRS) and examining how suicidal ideation and behavior relate to sex, age and family history of suicide.",
+  "btn": "Read the paper",
+  "paperUrl": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2050531/full",
+  "doiUrl": "https://doi.org/10.3389/fpsyt.2026.2050531",
+  "cards": [
+   {
+    "t": "Scientific Day organizer",
+    "x": "Organizes the monthly Scientific Day at Al-Razi Psychiatric Hospital since 2025, with lectures by psychiatrists, psychologists, pharmacists and other specialists."
+   },
+   {
+    "t": "Continuing medical education",
+    "x": "Delivered CME sessions for psychiatrists at Psy Care Clinic (The Aging Brain; Understanding BPSD), developed a psychiatric history-taking template for elderly patients, and taught psychiatric nurses."
+   },
+   {
+    "t": "Libyan Psychiatrists Union",
+    "x": "Co-founded and runs a national professional network: scientific discussions, online lectures, journal clubs and case discussions."
+   },
+   {
+    "t": "Teaching medical students",
+    "x": "A bilingual (Arabic-English) Behavioral Science course with case-based materials and study roadmaps, plus supervision of University of Tripoli medical interns."
+   },
+   {
+    "t": "Digital emotional intelligence",
+    "x": "Presented at the Libya Healthcare Exhibition 2025 the first Libyan work on collective emotional intelligence in online psychological support communities."
+   },
+   {
+    "t": "Psycho-oncology, internationally",
+    "x": "Took part in the Oman Cancer Association's high-level meeting on cancer prevention and control (Muscat, December 2026), contributing perspectives on psychosocial support and psycho-oncology."
+   }
+  ]
+ }
 };

@@ -105,3 +105,14 @@ footer img{height:56px}footer p{margin:0}footer a{text-decoration:none}
 .hours{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
 .hours li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
 .hours span{color:var(--muted);font-weight:600}.hours b{color:var(--green)}
+
+/* ---- v10: research ---- */
+.research{background:var(--green);color:#e8efe9}.research h2{color:#fff}.research .sub{color:#b9cdc1}
+.paper{background:var(--cream);color:var(--ink);border-radius:20px;padding:30px;display:grid;gap:12px;border-inline-start:6px solid var(--gold);margin:8px 0 28px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.paper .badge{justify-self:start;background:var(--gold);color:#fff;font-size:.78rem;font-weight:600;padding:3px 12px;border-radius:999px}
+.paper h3{font-size:1.2rem;line-height:1.5;margin:0;text-align:start}.paper p{margin:0;color:var(--muted)}
+.paper .meta{display:flex;flex-wrap:wrap;gap:6px 20px;color:var(--green);font-weight:600;font-size:.9rem}
+.paper .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.research .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2)}.research .card h3{color:#fff}.research .card p{color:#cddbd2}
+.links{margin:8px 0 0;font-size:.93rem}.links a{color:var(--green);font-weight:600}
+.research .cards{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
