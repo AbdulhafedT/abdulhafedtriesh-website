@@ -63,7 +63,7 @@ window.L.en = {
   "cvTeaserTitle": "Curriculum vitae",
   "cvTeaserText": "Education, clinical experience, teaching, talks and community work, all in one page.",
   "viewCv": "View the full CV →",
-  "faqTitle": "Common questions",
+  "faqTitle": "Frequently asked questions",
   "footerWa": "WhatsApp: ",
   "cvTitle": "Curriculum vitae",
   "certsTitle": "Certificates & training",
@@ -73,7 +73,10 @@ window.L.en = {
   "cvCtaTitle": "Ready for an online consultation?",
   "cvCtaText": "Submit your appointment request online.",
   "sep": ", ",
-  "research": "Research"
+  "research": "Research",
+  "faqSub": "Answers to the most common questions about consultations and services.",
+  "faqMoreTitle": "Have another question?",
+  "faqMoreText": "If you can't find your answer here, contact the team and we'll be glad to help and give you the information you need."
  },
  "highlights": [
   "MBBS, University of Tripoli (2023)",
@@ -178,20 +181,105 @@ window.L.en = {
  ],
  "faq": [
   {
-   "q": "How do I request an appointment?",
-   "a": "Fill in the short online form. It does not confirm an appointment: the team reviews your request and contacts you to arrange a suitable time."
+   "cat": "Services & consultations",
+   "items": [
+    {
+     "q": "Who is Dr. Abdulhafed Triesh?",
+     "a": "Dr. Abdulhafed Triesh is a psychiatrist who provides assessment, diagnosis and psychological treatment, helping people understand and manage psychological difficulties through treatment plans based on science and medical practice."
+    },
+    {
+     "q": "Which conditions can I consult about?",
+     "a": "You can book a consultation for a wide range of psychological problems and disorders, including:",
+     "list": [
+      "Anxiety disorders and panic attacks",
+      "Depression and mood disorders",
+      "Obsessive-compulsive disorder",
+      "Sleep disorders",
+      "Personality disorders and difficulty regulating emotions",
+      "Stress and psychological pressure",
+      "Addiction and substance use disorders",
+      "Psychological, emotional and social problems"
+     ]
+    },
+    {
+     "q": "Can I have a consultation online?",
+     "a": "Yes. Online psychological consultations are available. You can have your consultation from anywhere without needing to attend in person, as long as you have privacy and a good internet connection."
+    },
+    {
+     "q": "Is an online consultation effective?",
+     "a": "Yes. Online consultations can be effective and suitable for many cases, especially assessment, follow-up and psychotherapy. However, some cases may need an in-person assessment or direct medical intervention, depending on the nature of the case."
+    }
+   ]
   },
   {
-   "q": "Can I book an in-person visit here?",
-   "a": "No. Appointments through this website are online only. My in-person clinics, days and hours are listed in the schedule section for your information."
+   "cat": "Booking & appointments",
+   "items": [
+    {
+     "q": "How do I book an appointment?",
+     "a": "You can submit a request through the booking form on this page, or contact us on WhatsApp. The team will review your request and contact you to arrange the appointment and complete the booking. Submitting the form does not confirm an appointment."
+    },
+    {
+     "q": "Can I book an in-person visit through this website?",
+     "a": "No. Appointments through this website are online only. My in-person clinics, days and hours are listed in the schedule section for your information."
+    },
+    {
+     "q": "Can I arrange a home visit?",
+     "a": "A home visit may be possible for some cases, depending on the nature of the case, the geographic location and whether the service can be provided. Please contact the team for details."
+    },
+    {
+     "q": "Can I book for someone else?",
+     "a": "Yes. A family member or close person can request a consultation for someone else. It is best if the person concerned knows about the consultation, agrees to it, and takes part in the assessment themselves as far as possible, with special consideration for minors and legal capacity."
+    },
+    {
+     "q": "How long is a consultation?",
+     "a": "A consultation usually lasts a full hour (60 minutes), giving enough time to understand the problem, discuss symptoms and psychological history, and set appropriate recommendations."
+    },
+    {
+     "q": "Do I need to prepare before the session?",
+     "a": "No complicated preparation is needed, but it helps to:",
+     "list": [
+      "Have any previous medical or psychological reports ready",
+      "Prepare a list of the medications you currently take",
+      "Think about the main symptoms and problems you want to discuss",
+      "Choose a quiet place that guarantees privacy, especially for online consultations"
+     ]
+    },
+    {
+     "q": "Can I cancel or change my appointment?",
+     "a": "If you can't attend, please contact the team as soon as possible so that a change can be arranged according to the usual procedures."
+    },
+    {
+     "q": "Can I contact the doctor directly?",
+     "a": "You can contact the team of Dr. Abdulhafed Triesh's office through the official channels on this website (WhatsApp and email). The team will help with questions about services, bookings and arranging appointments."
+    }
+   ]
   },
   {
-   "q": "Is my information private?",
-   "a": "Yes. Please share only appointment-related details in the form, and avoid detailed medical information, medication lists or emergencies."
+   "cat": "Privacy & treatment",
+   "items": [
+    {
+     "q": "Can I get a prescription during an online consultation?",
+     "a": "Medication treatment can be discussed and the need for it assessed during the consultation. Whether a prescription is issued depends on the clinical assessment, the nature of the case, and the medical regulations in force."
+    },
+    {
+     "q": "Can I continue treatment after the first session?",
+     "a": "Absolutely. Some cases need regular follow-up sessions to monitor improvement, assess the response to treatment, and review and adjust the treatment plan when needed. The type of follow-up is decided according to each person's needs."
+    },
+    {
+     "q": "Are my personal details and the consultation confidential?",
+     "a": "Yes. Personal and medical information shared during the consultation is treated confidentially and professionally, and is disclosed only in line with professional and legal rules, or where necessary to protect the patient or others from serious risk."
+    }
+   ]
   },
   {
-   "q": "Is this for emergencies?",
-   "a": "No. If you or someone else is at immediate risk of harm, seek urgent medical help rather than waiting for a response to the form."
+   "cat": "Psychiatric emergencies",
+   "alert": true,
+   "items": [
+    {
+     "q": "What should I do in a psychological emergency?",
+     "a": "If you are in acute psychological crisis, or have thoughts or intentions of harming yourself or others, do not wait for an online consultation. Go to the nearest emergency department or seek urgent medical help, and ask a trusted person to stay with you until you get help."
+    }
+   ]
   }
  ],
  "cv": [

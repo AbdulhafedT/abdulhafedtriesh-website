@@ -116,3 +116,13 @@ footer img{height:56px}footer p{margin:0}footer a{text-decoration:none}
 .research .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2)}.research .card h3{color:#fff}.research .card p{color:#cddbd2}
 .links{margin:8px 0 0;font-size:.93rem}.links a{color:var(--green);font-weight:600}
 .research .cards{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+
+/* ---- v11: FAQ ---- */
+.faq-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.tab{border:1.5px solid var(--line);background:var(--cream);color:var(--green);padding:8px 18px;border-radius:999px;font:600 .9rem var(--sans);cursor:pointer;transition:.2s}
+[lang=ar] .tab{font-family:Cairo,var(--sans)}.tab:hover{border-color:var(--green)}
+.tab.on{background:var(--green);border-color:var(--green);color:#fff}
+.tab.alert-tab:not(.on){background:#f8efe6;border-color:var(--gold)}
+.faq ul{margin:8px 0 0;padding-inline-start:22px;color:var(--muted)}.faq li{margin-bottom:4px}
+.faq-more{margin-top:36px;padding:28px;background:var(--cream);border:1px solid var(--line);border-radius:16px;text-align:center}
+.faq-more h3{margin-bottom:.3em}.faq-more p{color:var(--muted);max-width:40em;margin:0 auto}.faq-more .cta-row{justify-content:center;margin-bottom:0}

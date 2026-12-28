@@ -7,6 +7,13 @@
   const WA_MSG = { en: "Hello Dr. Triesh, I would like to ask about an online consultation.", ar: "مرحبًا د. طريش، أود الاستفسار عن استشارة عبر الإنترنت." };
   const page = document.body.dataset.page;
 
+  let faqCat = 0;
+  function renderFaq() {
+    const cats = LANGS[lang].faq; faqCat = Math.min(faqCat, cats.length - 1);
+    $("faq-tabs").innerHTML = cats.map((c, k) => `<button type="button" class="tab${c.alert ? " alert-tab" : ""}${k === faqCat ? " on" : ""}" data-k="${k}" aria-pressed="${k === faqCat}">${esc(c.cat)}</button>`).join("");
+    $("faq").innerHTML = cats[faqCat].items.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p>${f.list ? `<ul>${f.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</details>`).join("");
+  }
+
   function render() {
     const T = LANGS[lang], U = T.ui, h = document.documentElement;
     h.lang = lang; h.dir = T.dir; document.title = page === "cv" ? U.cvHtmlTitle : U.htmlTitle;
@@ -23,6 +30,7 @@
     const mail = "mailto:" + C.email + "?subject=" + encodeURIComponent(U.mailSubject);
     document.querySelectorAll(".mail-link").forEach((el) => { el.href = mail; el.textContent = C.email; });
     if ($("email-btn")) $("email-btn").href = mail;
+    if ($("faq-wa")) { $("faq-wa").href = wa; $("faq-mail").href = mail; }
     if ($("c-wa-num")) { $("c-wa-num").textContent = C.phoneShow; $("c-wa-num").href = wa; $("c-wa-btn").href = wa; $("c-loc").textContent = T.location; }
     if ($("cv-wa")) { $("cv-wa").textContent = C.phoneShow; $("cv-wa").href = wa; }
     $("socials").innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("");
@@ -51,7 +59,7 @@
     $("paper").innerHTML = `<span class="badge">${esc(R.badge)}</span><h3 dir="ltr" lang="en">${esc(R.paperTitle)}</h3><div class="meta"><span>${esc(R.journal)}</span><span>${esc(R.date)}</span><span>${esc(R.role)}</span></div><p>${esc(R.text)}</p><div class="actions"><a class="btn" href="${esc(R.paperUrl)}" target="_blank" rel="noopener">${esc(R.btn)}</a><a class="btn ghost" href="${esc(R.doiUrl)}" target="_blank" rel="noopener" dir="ltr">DOI</a></div>`;
     $("r-cards").innerHTML = R.cards.map((c) => `<div class="card"><h3>${esc(c.t)}</h3><p>${esc(c.x)}</p></div>`).join("");
     $("highlights").innerHTML = T.highlights.map((s) => `<span>${esc(s)}</span>`).join("");
-    $("faq").innerHTML = T.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
+    renderFaq();
 
     // Google Form: embedded in the page (reloaded only if the form link changes, so typed answers are kept)
     const url = (lang === "ar" && C.formUrlAr) ? C.formUrlAr : C.formUrl, fr = $("frame");
@@ -68,5 +76,6 @@
     $("print-btn").addEventListener("click", () => window.print());
     window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach((d) => { d.open = true; }));
   }
+  if ($("faq-tabs")) $("faq-tabs").addEventListener("click", (e) => { const t = e.target.closest(".tab"); if (t) { faqCat = +t.dataset.k; renderFaq(); } });
   render();
 })();
